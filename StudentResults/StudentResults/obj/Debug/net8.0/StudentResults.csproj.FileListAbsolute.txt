@@ -1,0 +1,14 @@
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\bin\Debug\net8.0\StudentResults.exe
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\bin\Debug\net8.0\StudentResults.deps.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\bin\Debug\net8.0\StudentResults.runtimeconfig.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\bin\Debug\net8.0\StudentResults.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\bin\Debug\net8.0\StudentResults.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfoInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfo.cs
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.csproj.CoreCompileInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\refint\StudentResults.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\StudentResults.genruntimeconfig.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\StudentResults\StudentResults\obj\Debug\net8.0\ref\StudentResults.dll
