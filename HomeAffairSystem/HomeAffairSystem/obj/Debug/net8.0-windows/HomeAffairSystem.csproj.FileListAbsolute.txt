@@ -1,0 +1,17 @@
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\bin\Debug\net8.0-windows\HomeAffairSystem.exe
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\bin\Debug\net8.0-windows\HomeAffairSystem.deps.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\bin\Debug\net8.0-windows\HomeAffairSystem.runtimeconfig.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\bin\Debug\net8.0-windows\HomeAffairSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\bin\Debug\net8.0-windows\HomeAffairSystem.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.Form1.resources
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.Properties.Resources.resources
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.csproj.GenerateResource.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.AssemblyInfoInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.AssemblyInfo.cs
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.csproj.CoreCompileInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\refint\HomeAffairSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\HomeAffairSystem.genruntimeconfig.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\HomeAffairSystem\HomeAffairSystem\obj\Debug\net8.0-windows\ref\HomeAffairSystem.dll

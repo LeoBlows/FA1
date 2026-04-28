@@ -1,0 +1,14 @@
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\bin\Debug\net8.0\MunicipleSystem.exe
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\bin\Debug\net8.0\MunicipleSystem.deps.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\bin\Debug\net8.0\MunicipleSystem.runtimeconfig.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\bin\Debug\net8.0\MunicipleSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\bin\Debug\net8.0\MunicipleSystem.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.AssemblyInfoInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.AssemblyInfo.cs
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.csproj.CoreCompileInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\refint\MunicipleSystem.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\MunicipleSystem.genruntimeconfig.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\MunicipleSystem\MunicipleSystem\obj\Debug\net8.0\ref\MunicipleSystem.dll

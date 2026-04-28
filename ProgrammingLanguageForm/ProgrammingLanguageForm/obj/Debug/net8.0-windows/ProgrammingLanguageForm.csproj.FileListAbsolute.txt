@@ -1,0 +1,16 @@
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\bin\Debug\net8.0-windows\ProgrammingLanguageForm.exe
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\bin\Debug\net8.0-windows\ProgrammingLanguageForm.deps.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\bin\Debug\net8.0-windows\ProgrammingLanguageForm.runtimeconfig.json
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\bin\Debug\net8.0-windows\ProgrammingLanguageForm.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\bin\Debug\net8.0-windows\ProgrammingLanguageForm.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.Form1.resources
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.csproj.GenerateResource.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.AssemblyInfoInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.AssemblyInfo.cs
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.csproj.CoreCompileInputs.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\refint\ProgrammingLanguageForm.dll
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.pdb
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ProgrammingLanguageForm.genruntimeconfig.cache
+C:\Users\leobl\OneDrive\Desktop\SDT FA1\ProgrammingLanguageForm\ProgrammingLanguageForm\obj\Debug\net8.0-windows\ref\ProgrammingLanguageForm.dll
